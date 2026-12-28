@@ -3,9 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=1ABC9C&center=true&vCenter=true&width=600&height=45&lines=Full+Stack+MERN+Developer;React.js+%7C+Next.js+%7C+Node.js+%7C+Nest.js;Building+Scalable%2C+Production-Grade+Web+Apps;Always+Learning+%2C+Always+Building" alt="Typing SVG" />
 </div>
 <p align="center">
-  <a href="https://www.mohdismaeel.me"><img src="https://img.shields.io/badge/🌐_Portfolio-1abc9c?style=for-the-badge&logoColor=white" /></a>
-  <a href="https://resume.mohdismaeel.me"><img src="https://img.shields.io/badge/📄_Resume-0077B5?style=for-the-badge&logoColor=white" /></a>
-  <a href="https://code.mohdismaeel.me"><img src="https://img.shields.io/badge/💻_Code-6e40c9?style=for-the-badge&logoColor=white" /></a>
+  <a href="https://ismxstudio.site"><img src="https://img.shields.io/badge/🌐_Portfolio-1abc9c?style=for-the-badge&logoColor=white" /></a>
   <a href="https://www.autoinsta.in"><img src="https://img.shields.io/badge/🚀_AutoInsta-e1306c?style=for-the-badge&logoColor=white" /></a>
 </p>
 ---
@@ -86,9 +84,7 @@
 ### 🔗 My Live Projects / Links
 | Project | Details |
 |---|---|
-| **[Portfolio](https://www.mohdismaeel.me)** | My personal developer portfolio — showcases work experience, featured projects, blogs, education timeline, and live LeetCode/GeeksforGeeks coding stats. Built with Next.js (SSR) for top search-engine rankings, has a built-in terminal easter egg, and a contact form. |
-| **[Resume](https://resume.mohdismaeel.me)** | A dynamic, fully-automated resume builder. Anyone can enter their own details (experience, education, skills, projects) and instantly generate a polished, professionally-formatted resume from a fixed template — no design work needed. |
-| **[Code](https://code.mohdismaeel.me)** | A "code-to-image" snippet generator for sharing code on social media. Paste your code, choose the language (Java, JavaScript, Python), pick a theme (VS Code Dark, Dracula, Monokai), pick a window style (macOS/Windows), add a title/watermark, and download it as a shareable image. |
+| **[Portfolio](https://ismxstudio.site)** | My personal developer portfolio — showcases work experience, featured projects, blogs, education timeline, and live LeetCode/GeeksforGeeks coding stats. Built with Next.js (SSR) for top search-engine rankings, has a built-in terminal easter egg, and a contact form. |
 | **[AutoInsta](https://www.autoinsta.in)** | An AI-powered Instagram automation platform. Users sign in with Google, connect their Instagram business account via Meta's official OAuth API, and automate comment replies, DMs, and story engagement 24/7 — with built-in rate-limit protection to keep accounts safe, plus full activity logs. |
  
 ---
